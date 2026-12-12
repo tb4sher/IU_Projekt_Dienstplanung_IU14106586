@@ -1,0 +1,44 @@
+@startuml
+skinparam dpi 220
+!pragma layout smetana
+top to bottom direction
+skinparam monochrome true
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Arial
+skinparam defaultFontSize 14
+hide circle
+hide empty members
+class MainWindow <<Desktop>> {
+  -montag : DateOnly
+  -speicher : Dateispeicher
+  -uhr : IHeutigesDatum
+  -Zeigen()
+}
+class Dateispeicher <<Infrastructure>> {
+  +Stand : Planungsdaten
+  +Aendern(aktion)
+  +Speichern(neu)
+}
+class Planungsservice <<Core>> {
+  {static} +Erzeugen(d, w, heute, ersetzen)
+  {static} +Zuweisen(d, w, s, person, heute, bestaetigt)
+  {static} +Abschliessen(d, w, heute, bestaetigt)
+}
+class Regelpruefer <<Core>> {
+  {static} +Kandidaten(d, w, s, manuell)
+  {static} +Bericht(d, w)
+}
+class Planungsdaten <<Core>> {
+  +Personal : List<Mitarbeiter>
+  +Wochen : List<Planungswoche>
+  +Regeln : Regelparameter
+}
+MainWindow --> Dateispeicher
+MainWindow ..> Planungsservice
+MainWindow ..> Regelpruefer
+Planungsservice ..> Planungsdaten
+Dateispeicher --> Planungsdaten : Stand
+Planungsservice ..> Regelpruefer
+Regelpruefer ..> Planungsdaten
+@enduml

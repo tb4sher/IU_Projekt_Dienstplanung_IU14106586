@@ -1,0 +1,106 @@
+@startuml
+skinparam dpi 200
+skinparam nodesep 25
+skinparam ranksep 45
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam class {
+  BackgroundColor White
+  BorderColor Black
+}
+hide methods
+
+class Mitarbeiter {
+  personalnummer : Text
+  vorname : Text
+  nachname : Text
+  eintrittsdatum : Datum
+  wochenstunden : Dezimalzahl
+  aktiv : Wahrheitswert
+}
+
+class Qualifikationsart {
+  bezeichnung : Text
+  typ : QualifikationsTyp
+  intervallMonate : Ganzzahl [0..1]
+}
+
+class Qualifikationszuordnung {
+  stichtag : Datum
+  /gueltigBis : Datum [0..1]
+}
+
+class Schichtart {
+  bezeichnung : Text
+  beginn : Uhrzeit
+  ende : Uhrzeit
+  pausendauer : Ganzzahl
+  ausgleichspflichtig : Wahrheitswert
+  aktiv : Wahrheitswert
+}
+
+class Bedarfsvorlage {
+  wochentag : Wochentag
+  anzahl : Ganzzahl
+}
+
+class Planungswoche {
+  jahr : Ganzzahl
+  kalenderwoche : Ganzzahl
+  status : PlanStatus
+  abschlussdatum : Datum [0..1]
+}
+
+class Schicht {
+  datum : Datum
+  bedarf : Ganzzahl
+}
+
+class Zuweisung {
+  uebersteuert : Wahrheitswert
+  aktivBeiFreigabe : Wahrheitswert [0..1]
+}
+
+class Abwesenheit {
+  beginn : Datum
+  ende : Datum
+  art : AbwesenheitsArt
+}
+
+class Schichtwunsch {
+  datum : Datum
+  wunschart : WunschArt
+}
+
+class Regelparameter {
+  mindestruhezeitStunden : Dezimalzahl
+  maxSchichtstunden : Dezimalzahl
+  maxArbeitstageInFolge : Ganzzahl
+  betrachtungszeitraumWochen : Ganzzahl
+  verteilungstoleranz : Dezimalzahl
+  warnvorlaufTage : Ganzzahl
+}
+
+class Regelverstoss <<transient>> {
+  regelart : Text
+  schweregrad : Schweregrad
+  beschreibung : Text
+}
+
+Mitarbeiter "1" -- "0..*" Qualifikationszuordnung
+Qualifikationsart "1" -- "0..*" Qualifikationszuordnung
+Schichtart "0..*" -- "0..*" Qualifikationsart : fordert
+Schichtart "1" -- "0..*" Bedarfsvorlage
+Schichtart "1" -- "0..*" Schicht
+Planungswoche "1" *-- "0..*" Schicht
+Schicht "1" *-- "0..*" Zuweisung
+Mitarbeiter "1" -- "0..*" Zuweisung
+Mitarbeiter "1" -- "0..*" Abwesenheit
+Mitarbeiter "1" -- "0..*" Schichtwunsch
+Schichtwunsch "0..*" -- "0..1" Schichtart
+Regelverstoss "0..*" -- "0..1" Mitarbeiter : betrifft
+Regelverstoss "0..*" -- "0..1" Schicht : betrifft
+
+@enduml

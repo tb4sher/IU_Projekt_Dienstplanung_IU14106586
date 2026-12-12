@@ -1,0 +1,32 @@
+@startuml
+skinparam dpi 220
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 15
+hide footbox
+participant "MainWindow" as UI
+participant "Dateispeicher" as DS
+participant "Planungsservice" as PS
+participant "Regelpruefer" as RP
+note over UI : Vorhandene Zuweisungen?\nErsetzen bestätigen lassen.
+UI -> DS : Aendern(aktion)
+activate DS
+DS -> DS : Arbeitskopie erstellen
+DS -> PS : Erzeugen(...) auf Kopie
+activate PS
+PS -> PS : Status, Datum, Bedarf prüfen
+loop je Schicht und offenem Platz
+  PS -> RP : Kandidaten(..., false)
+  RP --> PS : zulässige Personen in Rangfolge
+  PS -> PS : beste Person zuweisen\noder Schicht offen lassen
+end
+PS --> DS : Entwurf berechnet
+deactivate PS
+DS -> DS : Daten prüfen, Datei austauschen,\nStand übernehmen
+DS --> UI : gespeichert
+deactivate DS
+UI -> RP : Bericht(Stand, Woche)
+RP --> UI : Konflikte und offene Bedarfe
+note over UI, DS : Bei Abbruch oder Schreibfehler bleibt der letzte Stand erhalten.
+@enduml

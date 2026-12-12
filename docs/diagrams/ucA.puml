@@ -1,0 +1,40 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+skinparam shadowing false
+skinparam usecase {
+  BackgroundColor White
+  BorderColor Black
+}
+skinparam defaultFontName Arial
+skinparam defaultFontSize 13
+
+actor "Teamleiter" as TL
+rectangle "Dienstplanungsanwendung: Verwaltung, Einsicht und Ausgabe" {
+  usecase "Beschäftigte verwalten" as UC01
+  usecase "Qualifikationen verwalten" as UC02
+  usecase "Schichtarten und Personalbedarf verwalten" as UC03
+  usecase "Abwesenheiten erfassen" as UC04
+  usecase "Schichtwünsche erfassen" as UC05
+  usecase "Regelparameter konfigurieren" as UC06
+  usecase "Planungswoche anlegen" as UC07
+  usecase "Wochenplan und Konflikte einsehen" as UC09
+  usecase "Ablaufende Qualifikationen einsehen" as UC13
+  usecase "Verteilung ausgleichspflichtiger Schichten einsehen" as UC14
+  usecase "Wochenplan exportieren" as UC15
+  usecase "Beispieldatensatz laden" as UC16
+}
+
+TL --> UC01
+TL --> UC02
+TL --> UC03
+TL --> UC04
+TL --> UC05
+TL --> UC06
+TL --> UC07
+TL --> UC09
+TL --> UC13
+TL --> UC14
+TL --> UC15
+TL --> UC16
+@enduml

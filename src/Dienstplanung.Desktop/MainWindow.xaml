@@ -1,0 +1,19 @@
+<Window x:Class="Dienstplanung.Desktop.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Dienstplanung · Zustelldepot" Width="1230" Height="850" MinWidth="850" MinHeight="570" FontFamily="Segoe UI" FontSize="14" WindowStartupLocation="CenterScreen" Background="White">
+  <DockPanel>
+    <Border DockPanel.Dock="Bottom" Background="#EAF0EB" Padding="15,7"><TextBlock Name="Status" TextWrapping="Wrap"/></Border>
+    <Border DockPanel.Dock="Left" Width="192" Background="#20392F" Padding="11,18">
+      <StackPanel>
+        <TextBlock Text="Dienstplanung" FontSize="22" Foreground="White" FontWeight="SemiBold" Margin="5,0,0,16"/>
+        <ListBox Name="Navigation" Background="Transparent" BorderThickness="0" Foreground="White" SelectionChanged="AnsichtWechseln" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+          <ListBox.ItemContainerStyle><Style TargetType="ListBoxItem"><Setter Property="Padding" Value="7,8"/><Setter Property="HorizontalContentAlignment" Value="Stretch"/></Style></ListBox.ItemContainerStyle>
+        </ListBox>
+      </StackPanel>
+    </Border>
+    <DockPanel Margin="18,12">
+      <TextBlock Name="Titel" DockPanel.Dock="Top" FontSize="24" FontWeight="SemiBold" Margin="0,0,0,6"/>
+      <WrapPanel Name="Aktionen" DockPanel.Dock="Top" Margin="0,0,0,6"/>
+      <ContentControl Name="Inhalt" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch"/>
+    </DockPanel>
+  </DockPanel>
+</Window>

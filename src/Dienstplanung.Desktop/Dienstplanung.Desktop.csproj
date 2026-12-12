@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Update="Beispieldaten/Beispieldepot.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <ProjectReference Include="../Dienstplanung.Core/Dienstplanung.Core.csproj" />
+    <ProjectReference Include="../Dienstplanung.Infrastructure/Dienstplanung.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

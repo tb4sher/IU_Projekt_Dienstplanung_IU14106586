@@ -1,0 +1,1062 @@
+{
+  "Bezugsmontag": "2026-11-16",
+  "Daten": {
+    "Version": 1,
+    "Personal": [
+      {
+        "Id": "1ec7c23e-2070-4471-86e3-a8042e3376ce",
+        "Personalnummer": "D001",
+        "Vorname": "Alex",
+        "Nachname": "Alster",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 20,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2026-11-14",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "75e88c8b-17ea-47dc-99a2-f167fe8e649d",
+        "Personalnummer": "D002",
+        "Vorname": "Kim",
+        "Nachname": "Bach",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 37.5,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2026-11-26",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "baf8ed42-b21b-4756-b937-473caab236be",
+        "Personalnummer": "D003",
+        "Vorname": "Lea",
+        "Nachname": "Berg",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 37.5,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "486b16d6-c798-4892-b7c1-12e2a275d1c7",
+        "Personalnummer": "D004",
+        "Vorname": "Jonas",
+        "Nachname": "Blume",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 20,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "93c4580a-0de4-41cb-9e3b-83caf1b99863",
+        "Personalnummer": "D005",
+        "Vorname": "Aylin",
+        "Nachname": "Born",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 37.5,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "03ef4cbc-2ad9-4333-9469-8d8729723331",
+        "Personalnummer": "D006",
+        "Vorname": "Mika",
+        "Nachname": "Busch",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 37.5,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "ff34f817-e44d-4a56-93c0-06e68047b6ea",
+        "Personalnummer": "D007",
+        "Vorname": "Elif",
+        "Nachname": "Dahl",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 20,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "0d23bf49-1a0f-40e2-90e4-15e226b3d34b",
+        "Personalnummer": "D008",
+        "Vorname": "Milan",
+        "Nachname": "Eck",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 37.5,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "6122991c-456e-43bb-984e-d53d1899143a",
+        "Personalnummer": "D009",
+        "Vorname": "Nora",
+        "Nachname": "Feld",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 37.5,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "4259d7cd-7eae-44a1-98db-551f6e744b28",
+        "Personalnummer": "D010",
+        "Vorname": "Finn",
+        "Nachname": "Fink",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 20,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "15153bf7-7dac-4fa1-8904-491f36e86b15",
+        "Personalnummer": "D011",
+        "Vorname": "Ida",
+        "Nachname": "Forst",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 37.5,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "978ce767-3d25-4656-a1eb-95d7597573ed",
+        "Personalnummer": "D012",
+        "Vorname": "Luca",
+        "Nachname": "Garten",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 37.5,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "0ee39643-f535-496a-bd60-64a10cf47066",
+        "Personalnummer": "D013",
+        "Vorname": "Jana",
+        "Nachname": "Hain",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 20,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "2d379ff3-7cc7-432b-8542-de14006482b6",
+        "Personalnummer": "D014",
+        "Vorname": "Ben",
+        "Nachname": "Heide",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 37.5,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "0987d800-7036-47ea-818e-e63c9533436b",
+        "Personalnummer": "D015",
+        "Vorname": "Seda",
+        "Nachname": "Hof",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 37.5,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "3c94b942-d005-4974-9b6a-88a44ce2c7d8",
+        "Personalnummer": "D016",
+        "Vorname": "Leon",
+        "Nachname": "Kern",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 20,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "0691d7d2-f3b0-49d4-8432-baa8a8befa87",
+        "Personalnummer": "D017",
+        "Vorname": "Mara",
+        "Nachname": "Linde",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 37.5,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "6d1d65e0-2675-4d16-b3c5-ae817d770c33",
+        "Personalnummer": "D018",
+        "Vorname": "Timo",
+        "Nachname": "Moor",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 37.5,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "d18e70d8-5726-477a-8bdb-a11fc93c3e19",
+        "Personalnummer": "D019",
+        "Vorname": "Samira",
+        "Nachname": "Nord",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 20,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "2c3c9c34-fb67-4388-a829-f342c169a5e9",
+        "Personalnummer": "D020",
+        "Vorname": "Jan",
+        "Nachname": "Rain",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 37.5,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "78ee3bb3-f703-451c-81da-2d4859bfad95",
+        "Personalnummer": "D021",
+        "Vorname": "Paula",
+        "Nachname": "See",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 37.5,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "75b75e8d-b000-4d74-943b-1558ae5a3d08",
+        "Personalnummer": "D022",
+        "Vorname": "Emil",
+        "Nachname": "Stein",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 20,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "b94f109e-ecdd-4abd-9554-195a342db47e",
+        "Personalnummer": "D023",
+        "Vorname": "Eda",
+        "Nachname": "Tal",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 37.5,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "228d2246-5db6-4a4d-be64-3f2fefd13c34",
+        "Personalnummer": "D024",
+        "Vorname": "Karl",
+        "Nachname": "Wald",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 37.5,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      },
+      {
+        "Id": "de081cb6-09d0-4f0f-84ab-7236220b5290",
+        "Personalnummer": "D025",
+        "Vorname": "Liv",
+        "Nachname": "West",
+        "Eintritt": "2024-11-16",
+        "Wochenstunden": 20,
+        "Aktiv": true,
+        "Nachweise": {
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa": "2027-11-16",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907": "2024-11-16",
+          "655d3686-4745-452e-b0ea-3d9af4895243": "2026-08-16"
+        }
+      }
+    ],
+    "Qualifikationen": [
+      {
+        "Id": "7e26fa78-fc14-4384-b319-68a68cb2aaaa",
+        "Name": "Fahrberechtigung",
+        "Typ": 1,
+        "Monate": 12
+      },
+      {
+        "Id": "363f2436-3840-45ae-aea1-2d1fd6fe0907",
+        "Name": "Depoteinweisung",
+        "Typ": 0,
+        "Monate": 12
+      },
+      {
+        "Id": "655d3686-4745-452e-b0ea-3d9af4895243",
+        "Name": "Sicherheitsunterweisung",
+        "Typ": 2,
+        "Monate": 12
+      }
+    ],
+    "Arten": [
+      {
+        "Id": "6843766d-ab12-4638-bb67-eb412e01b68a",
+        "Name": "Frühdienst",
+        "Beginn": "06:00:00",
+        "Ende": "14:00:00",
+        "Pause": 30,
+        "Ausgleich": false,
+        "Aktiv": true,
+        "Anforderungen": [
+          "7e26fa78-fc14-4384-b319-68a68cb2aaaa",
+          "363f2436-3840-45ae-aea1-2d1fd6fe0907"
+        ],
+        "Vorlage": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "Id": "360743e8-e388-4888-8ae3-59be457be438",
+        "Name": "Nachtdienst",
+        "Beginn": "22:00:00",
+        "Ende": "06:00:00",
+        "Pause": 30,
+        "Ausgleich": true,
+        "Aktiv": true,
+        "Anforderungen": [
+          "655d3686-4745-452e-b0ea-3d9af4895243"
+        ],
+        "Vorlage": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      }
+    ],
+    "Abwesenheiten": [
+      {
+        "Person": "1ec7c23e-2070-4471-86e3-a8042e3376ce",
+        "Von": "2026-11-16",
+        "Bis": "2026-11-16",
+        "Art": 0
+      }
+    ],
+    "Wuensche": [
+      {
+        "Person": "75e88c8b-17ea-47dc-99a2-f167fe8e649d",
+        "Tag": "2026-11-16",
+        "Schichtart": "360743e8-e388-4888-8ae3-59be457be438"
+      }
+    ],
+    "Wochen": [
+      {
+        "Montag": "2026-11-02",
+        "Abschluss": "2026-11-07",
+        "Schichten": [
+          {
+            "Tag": "2026-11-02",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 3,
+            "Besetzung": [
+              {
+                "Person": "1ec7c23e-2070-4471-86e3-a8042e3376ce",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "75e88c8b-17ea-47dc-99a2-f167fe8e649d",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "baf8ed42-b21b-4756-b937-473caab236be",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-02",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 1,
+            "Besetzung": [
+              {
+                "Person": "486b16d6-c798-4892-b7c1-12e2a275d1c7",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-03",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 3,
+            "Besetzung": [
+              {
+                "Person": "1ec7c23e-2070-4471-86e3-a8042e3376ce",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "75e88c8b-17ea-47dc-99a2-f167fe8e649d",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "baf8ed42-b21b-4756-b937-473caab236be",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-03",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 1,
+            "Besetzung": [
+              {
+                "Person": "93c4580a-0de4-41cb-9e3b-83caf1b99863",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-04",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 3,
+            "Besetzung": [
+              {
+                "Person": "1ec7c23e-2070-4471-86e3-a8042e3376ce",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "75e88c8b-17ea-47dc-99a2-f167fe8e649d",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "baf8ed42-b21b-4756-b937-473caab236be",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-04",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 1,
+            "Besetzung": [
+              {
+                "Person": "03ef4cbc-2ad9-4333-9469-8d8729723331",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-05",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 3,
+            "Besetzung": [
+              {
+                "Person": "1ec7c23e-2070-4471-86e3-a8042e3376ce",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "75e88c8b-17ea-47dc-99a2-f167fe8e649d",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "baf8ed42-b21b-4756-b937-473caab236be",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-05",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 1,
+            "Besetzung": [
+              {
+                "Person": "0d23bf49-1a0f-40e2-90e4-15e226b3d34b",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-06",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 3,
+            "Besetzung": [
+              {
+                "Person": "1ec7c23e-2070-4471-86e3-a8042e3376ce",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "75e88c8b-17ea-47dc-99a2-f167fe8e649d",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "baf8ed42-b21b-4756-b937-473caab236be",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-06",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 1,
+            "Besetzung": [
+              {
+                "Person": "6122991c-456e-43bb-984e-d53d1899143a",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-07",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 2,
+            "Besetzung": [
+              {
+                "Person": "1ec7c23e-2070-4471-86e3-a8042e3376ce",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "75e88c8b-17ea-47dc-99a2-f167fe8e649d",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-07",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 1,
+            "Besetzung": [
+              {
+                "Person": "baf8ed42-b21b-4756-b937-473caab236be",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-08",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 0,
+            "Besetzung": [],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-08",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 0,
+            "Besetzung": [],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          }
+        ]
+      },
+      {
+        "Montag": "2026-11-09",
+        "Abschluss": "2026-11-14",
+        "Schichten": [
+          {
+            "Tag": "2026-11-09",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 3,
+            "Besetzung": [
+              {
+                "Person": "1ec7c23e-2070-4471-86e3-a8042e3376ce",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "75e88c8b-17ea-47dc-99a2-f167fe8e649d",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "baf8ed42-b21b-4756-b937-473caab236be",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-09",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 1,
+            "Besetzung": [
+              {
+                "Person": "15153bf7-7dac-4fa1-8904-491f36e86b15",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-10",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 3,
+            "Besetzung": [
+              {
+                "Person": "1ec7c23e-2070-4471-86e3-a8042e3376ce",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "75e88c8b-17ea-47dc-99a2-f167fe8e649d",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "baf8ed42-b21b-4756-b937-473caab236be",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-10",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 1,
+            "Besetzung": [
+              {
+                "Person": "978ce767-3d25-4656-a1eb-95d7597573ed",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-11",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 3,
+            "Besetzung": [
+              {
+                "Person": "1ec7c23e-2070-4471-86e3-a8042e3376ce",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "75e88c8b-17ea-47dc-99a2-f167fe8e649d",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "baf8ed42-b21b-4756-b937-473caab236be",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-11",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 1,
+            "Besetzung": [
+              {
+                "Person": "2d379ff3-7cc7-432b-8542-de14006482b6",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-12",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 3,
+            "Besetzung": [
+              {
+                "Person": "1ec7c23e-2070-4471-86e3-a8042e3376ce",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "75e88c8b-17ea-47dc-99a2-f167fe8e649d",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "baf8ed42-b21b-4756-b937-473caab236be",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-12",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 1,
+            "Besetzung": [
+              {
+                "Person": "0987d800-7036-47ea-818e-e63c9533436b",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-13",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 3,
+            "Besetzung": [
+              {
+                "Person": "1ec7c23e-2070-4471-86e3-a8042e3376ce",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "75e88c8b-17ea-47dc-99a2-f167fe8e649d",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "baf8ed42-b21b-4756-b937-473caab236be",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-13",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 1,
+            "Besetzung": [
+              {
+                "Person": "0691d7d2-f3b0-49d4-8432-baa8a8befa87",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-14",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 2,
+            "Besetzung": [
+              {
+                "Person": "1ec7c23e-2070-4471-86e3-a8042e3376ce",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              },
+              {
+                "Person": "75e88c8b-17ea-47dc-99a2-f167fe8e649d",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-14",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 1,
+            "Besetzung": [
+              {
+                "Person": "6d1d65e0-2675-4d16-b3c5-ae817d770c33",
+                "Uebersteuert": false,
+                "AktivBeiFreigabe": true
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-15",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 0,
+            "Besetzung": [],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-15",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 0,
+            "Besetzung": [],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          }
+        ]
+      },
+      {
+        "Montag": "2026-11-16",
+        "Abschluss": null,
+        "Schichten": [
+          {
+            "Tag": "2026-11-16",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 3,
+            "Besetzung": [
+              {
+                "Person": "1ec7c23e-2070-4471-86e3-a8042e3376ce",
+                "Uebersteuert": true,
+                "AktivBeiFreigabe": null
+              }
+            ],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-16",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 1,
+            "Besetzung": [],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-17",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 3,
+            "Besetzung": [],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-17",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 1,
+            "Besetzung": [],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-18",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 3,
+            "Besetzung": [],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-18",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 1,
+            "Besetzung": [],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-19",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 3,
+            "Besetzung": [],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-19",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 1,
+            "Besetzung": [],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-20",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 3,
+            "Besetzung": [],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-20",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 1,
+            "Besetzung": [],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-21",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 2,
+            "Besetzung": [],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-21",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 1,
+            "Besetzung": [],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-22",
+            "Art": "6843766d-ab12-4638-bb67-eb412e01b68a",
+            "Bedarf": 0,
+            "Besetzung": [],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          },
+          {
+            "Tag": "2026-11-22",
+            "Art": "360743e8-e388-4888-8ae3-59be457be438",
+            "Bedarf": 0,
+            "Besetzung": [],
+            "Ausfaelle": [],
+            "Ersatzplaetze": 0
+          }
+        ]
+      }
+    ],
+    "Regeln": {
+      "Ruhezeit": 11,
+      "Schichtstunden": 10,
+      "Arbeitstage": 6,
+      "Wochen": 8,
+      "Toleranz": 1,
+      "Warnfrist": 30
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Dienstplanung.Desktop/1.0.0": {
+        "dependencies": {
+          "Dienstplanung.Core": "1.0.0",
+          "Dienstplanung.Infrastructure": "1.0.0"
+        },
+        "runtime": {
+          "Dienstplanung.Desktop.dll": {}
+        }
+      },
+      "Dienstplanung.Core/1.0.0": {
+        "runtime": {
+          "Dienstplanung.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Dienstplanung.Infrastructure/1.0.0": {
+        "dependencies": {
+          "Dienstplanung.Core": "1.0.0"
+        },
+        "runtime": {
+          "Dienstplanung.Infrastructure.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Dienstplanung.Desktop/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Dienstplanung.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Dienstplanung.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

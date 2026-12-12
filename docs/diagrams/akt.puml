@@ -1,0 +1,64 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam activity {
+  BackgroundColor White
+  BorderColor Black
+  DiamondBackgroundColor White
+  DiamondBorderColor Black
+}
+
+start
+:Planungswoche auswählen;
+
+if (Planungswoche bearbeitbar?) then (nein)
+  :Hinweis ausgeben;
+  stop
+else (ja)
+endif
+
+if (Personalbedarf hinterlegt?) then (nein)
+  :Hinweis ausgeben;
+  stop
+else (ja)
+endif
+
+if (Entwurf mit Zuweisungen vorhanden?) then (ja)
+  if (Ersetzen bestätigt?) then (nein)
+    stop
+  else (ja)
+    :bisherige Zuweisungen verwerfen;
+  endif
+else (nein)
+endif
+
+:Schichten der Woche
+chronologisch ordnen;
+
+while (weitere Schicht zu prüfen?) is (ja)
+  :nächste Schicht wählen;
+  :Kandidaten anhand
+  der harten Regeln filtern;
+
+  while (Bedarf offen und Kandidat verfügbar?) is (ja)
+    :verbleibende Kandidaten anhand
+    der weichen Regeln bewerten;
+    :bestbewerteten Kandidaten
+    der Schicht zuweisen;
+    :Kandidatenliste und
+    Verteilungswerte aktualisieren;
+  endwhile (nein)
+
+  if (Bedarf vollständig gedeckt?) then (nein)
+    :Schicht als
+    offenen Bedarf vermerken;
+  else (ja)
+  endif
+endwhile (nein)
+
+:Regelverstöße ermitteln;
+:Konfliktbericht erzeugen;
+:Plan im Status Entwurf speichern;
+stop
+@enduml

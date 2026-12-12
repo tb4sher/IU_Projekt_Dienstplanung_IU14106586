@@ -1,0 +1,36 @@
+@startuml
+skinparam dpi 220
+left to right direction
+skinparam packageStyle rectangle
+skinparam shadowing false
+skinparam usecase {
+  BackgroundColor White
+  BorderColor Black
+}
+skinparam defaultFontName Arial
+skinparam defaultFontSize 13
+
+actor "Teamleiter" as TL
+rectangle "Dienstplanungsanwendung: Planerstellung und Umplanung" {
+  usecase "Wochenplan erzeugen" as UC08
+  usecase "Zuweisung manuell ändern" as UC10
+  usecase "Wochenplan abschließen" as UC11
+  usecase "Ausfall melden und Ersatz vorschlagen" as UC12
+  usecase "Regelkonformität prüfen" as UCP
+  usecase "Übersteuerung bestätigen" as UCU
+}
+
+TL --> UC08
+TL --> UC10
+TL --> UC11
+TL --> UC12
+
+UC08 ..> UCP : <<include>>
+UC10 ..> UCP : <<include>>
+UC11 ..> UCP : <<include>>
+UC12 ..> UCP : <<include>>
+UCU ..> UC10 : <<extend>>
+UCU ..> UC12 : <<extend>>
+
+TL -[hidden]-> UCU
+@enduml

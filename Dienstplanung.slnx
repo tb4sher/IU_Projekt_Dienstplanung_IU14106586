@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Dienstplanung.Core/Dienstplanung.Core.csproj" />
+    <Project Path="src/Dienstplanung.Infrastructure/Dienstplanung.Infrastructure.csproj" />
+    <Project Path="src/Dienstplanung.Desktop/Dienstplanung.Desktop.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Dienstplanung.Pruefung/Dienstplanung.Pruefung.csproj" />
+  </Folder>
+</Solution>
