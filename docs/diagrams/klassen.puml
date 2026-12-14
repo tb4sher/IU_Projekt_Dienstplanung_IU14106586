@@ -61,6 +61,7 @@ class Schicht {
 class Zuweisung {
   uebersteuert : Wahrheitswert
   aktivBeiFreigabe : Wahrheitswert [0..1]
+  artAktivBeiFreigabe : Wahrheitswert [0..1]
 }
 
 class Abwesenheit {

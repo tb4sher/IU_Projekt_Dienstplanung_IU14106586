@@ -39,9 +39,9 @@ public sealed record Abwesenheit(Guid Person, DateOnly Von, DateOnly Bis, Abwese
 public sealed record Wunsch(Guid Person, DateOnly Tag, Guid? Schichtart);
 public sealed record Zuweisung(Guid Person, bool Uebersteuert)
 {
-    // Beim Abschluss oder bei einer späteren Ersatzzuweisung festgehalten.
-    // Bei älteren abgeschlossenen Plänen ist der damalige Status unbekannt.
+    // Bei Abschluss oder Ersatz festgehalten. Bei älteren Plänen bedeutet null „unbekannt“.
     public bool? AktivBeiFreigabe { get; init; }
+    public bool? ArtAktivBeiFreigabe { get; init; }
 }
 public sealed class Schicht
 {

@@ -5,9 +5,9 @@ public static class Regelpruefer
     public static bool Uebersteuerbar(string regel) => regel is "GR-01" or "GR-05" or "GR-06" or "GR-07";
 
     public static List<Konflikt> HarteRegeln(Planungsdaten d, Schicht s, Mitarbeiter p) =>
-        HarteRegeln(d, s, p, p.Aktiv);
+        HarteRegeln(d, s, p, null);
 
-    private static List<Konflikt> HarteRegeln(Planungsdaten d, Schicht s, Mitarbeiter p, bool? aktiv)
+    private static List<Konflikt> HarteRegeln(Planungsdaten d, Schicht s, Mitarbeiter p, Zuweisung? freigabe)
     {
         var treffer = new List<Konflikt>();
         void Melden(string regel, string text) => treffer.Add(new("Hart", regel, text, s, p.Id));
@@ -15,8 +15,11 @@ public static class Regelpruefer
         var von = art.Von(s.Tag);
         var bis = art.Bis(s.Tag);
         var letzterTag = DateOnly.FromDateTime(bis.AddTicks(-1));
-        if (!art.Aktiv) Melden("GR-17", "Schichtart ist deaktiviert.");
-        if (aktiv == false || !p.HatGueltigeWochenstunden() || p.Eintritt > s.Tag)
+        // Niemals einen unbekannten früheren Status aus dem heutigen Stammdatensatz ableiten.
+        var artAktiv = freigabe is null ? art.Aktiv : freigabe.ArtAktivBeiFreigabe;
+        var personAktiv = freigabe is null ? p.Aktiv : freigabe.AktivBeiFreigabe;
+        if (artAktiv == false) Melden("GR-17", "Schichtart ist deaktiviert.");
+        if (personAktiv == false || !p.HatGueltigeWochenstunden() || p.Eintritt > s.Tag)
             Melden("GR-08", "Person ist am Schichtbeginn nicht planbar.");
         foreach (var id in art.Anforderungen)
         {
@@ -99,8 +102,7 @@ public static class Regelpruefer
             foreach (var z in s.Besetzung)
             {
                 var person = d.Person(z.Person);
-                var aktiv = w.Abschluss.HasValue ? z.AktivBeiFreigabe : person.Aktiv;
-                ergebnis.AddRange(HarteRegeln(d, s, person, aktiv));
+                ergebnis.AddRange(HarteRegeln(d, s, person, w.Abschluss.HasValue ? z : null));
                 if (z.Uebersteuert) ergebnis.Add(new("Übersteuerung", "GR-16", "Manuell bestätigt.", s, z.Person));
                 if (Wunschwert(d, s, z.Person) < 0)
                     ergebnis.Add(new("Weich", "GR-10", "Zuweisung weicht vom Tageswunsch ab.", s, z.Person));

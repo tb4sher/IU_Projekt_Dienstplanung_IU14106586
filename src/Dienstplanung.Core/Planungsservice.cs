@@ -51,7 +51,8 @@ public static class Planungsservice
         Fordere(k != null, "Diese Person steht für die Schicht nicht zur Verfügung.");
         bool overrideNoetig = k!.Hinweise.Length != 0;
         Fordere(!overrideNoetig || bestaetigt, "Regelübersteuerung muss ausdrücklich bestätigt werden.");
-        s.Besetzung.Add(new(person, overrideNoetig) { AktivBeiFreigabe = w.Abschluss.HasValue ? k.Person.Aktiv : null });
+        var zuweisung = new Zuweisung(person, overrideNoetig);
+        s.Besetzung.Add(w.Abschluss.HasValue ? Freigeben(d, s, zuweisung) : zuweisung);
         if (w.Abschluss.HasValue) s.Ersatzplaetze--;
     }
 
@@ -66,6 +67,12 @@ public static class Planungsservice
         }
     }
 
+    private static Zuweisung Freigeben(Planungsdaten d, Schicht s, Zuweisung z) => z with
+    {
+        AktivBeiFreigabe = d.Person(z.Person).Aktiv,
+        ArtAktivBeiFreigabe = d.Art(s.Art).Aktiv
+    };
+
     public static void Abschliessen(Planungsdaten d, Planungswoche w, DateOnly heute, bool bestaetigt)
     {
         Aenderbar(w, heute);
@@ -74,8 +81,7 @@ public static class Planungsservice
         {
             for (int i = 0; i < schicht.Besetzung.Count; i++)
             {
-                var zuweisung = schicht.Besetzung[i];
-                schicht.Besetzung[i] = zuweisung with { AktivBeiFreigabe = d.Person(zuweisung.Person).Aktiv };
+                schicht.Besetzung[i] = Freigeben(d, schicht, schicht.Besetzung[i]);
             }
         }
         w.Abschluss = heute;

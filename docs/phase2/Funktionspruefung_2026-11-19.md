@@ -1,12 +1,28 @@
 # Funktionsprüfung der Windows-Auslieferung
 
-## Abgabestand vom 12.12.2026
+## Abgabestand vom 14.12.2026
+
+Der Release-Build lief ohne Warnungen und Fehler. Mit den ausgelieferten Bibliotheken bestanden alle 13 Prüfgruppen einschließlich der neun WPF-Ansichten. Im ergänzenden Test bestanden 53 von 55 Einzelprüfungen. Die beiden bekannten Grenzen bei erneuerten Unterweisungen und der Zeitumstellung blieben reproduzierbar.
+
+### Nachprüfung der Schichtart (GR-17)
+
+Nach dem Laden des Beispieldepots für die Woche ab dem 14.12. enthielt die abgeschlossene Vorwoche 23 Zuweisungen. Die Deaktivierung der Schichtart „Frühdienst“ erzeugte im früheren Stand 17 rückwirkende Hinweise. Der neue Test reproduzierte den Fehler vor der Korrektur.
+
+Beim Abschluss und bei einer Ersatzzuweisung hält die Anwendung jetzt neben dem Status der Person auch den damaligen Aktivstatus der Schichtart fest. Der erneute Versuch ergab nach der Deaktivierung und dem Neustart 23 unveränderte Zuweisungen und keinen neuen Hinweis. In einer neu angelegten Woche stand ausschließlich der Nachtdienst zur Verfügung.
+
+Die zusätzliche Prüfgruppe kontrolliert außerdem den Entwurf, den abgebrochenen Abschluss, die Sperre bei der Ersatzsuche, die Wiederaktivierung und ältere Datensätze ohne gespeicherten Schichtartstatus. War die Schichtart beim Abschluss bereits deaktiviert, bleibt der damalige Konflikt auch nach der Wiederaktivierung sichtbar.
+
+### Messung zur Abgabe
+
+Im Prüffall mit 30 Beschäftigten dauerte die Planung einschließlich Konfliktbericht im Fachkern 4 ms. Der langsamste der neun Ansichtswechsel benötigte 668 ms. Die Planung der Folgewoche über die Oberfläche einschließlich Speichern, Bericht und Layout dauerte 293 ms. Die Einzelmessungen enden nach dem Layout und erlauben keine Aussage über den Zeitgewinn gegenüber der Tabellenplanung.
+
+## Prüfstand vom 12.12.2026
 
 Der separate Release-Build aus den vier Projektdateien für GitHub lief ohne Warnungen und Fehler. Die Auslieferung enthält die Windows-Anwendung, drei Projektbibliotheken, die Laufzeitkonfiguration, die Abhängigkeitsliste und das Beispieldepot.
 
 Mit den ausgelieferten Bibliotheken bestanden alle zwölf Prüfgruppen einschließlich der neun WPF-Ansichten. Im zusätzlichen Durchlauf bestanden 53 von 55 Einzelprüfungen. Auch nach dem erneuten Öffnen war der importierte Demoentwurf vorhanden. Die unten beschriebenen Befunde zu GR-01 und GR-06 ließen sich reproduzieren. Die spätere Deaktivierung führte zu keinem neuen Konflikt im abgeschlossenen Plan.
 
-| Einzelmessung mit 30 Beschäftigten | Entwicklungsversion aus Abschnitt 4.4 | Windows-Auslieferung |
+| Einzelmessung mit 30 Beschäftigten | Entwicklungsversion vom 12.12. | Windows-Auslieferung vom 12.12. |
 | --- | ---: | ---: |
 | Fachkern mit Konfliktbericht | 6 ms | 5 ms |
 | Langsamster Wechsel zwischen den neun Ansichten | 671 ms | 466 ms |

@@ -38,7 +38,8 @@ internal static class Program
             ("Erzeugung, Wiederholung, Übersteuerungsgrenzen", Planung),
             ("Sollanteil mit laufendem Entwurf und abgeschlossener Historie", Fairness),
             ("Abschluss, Ausfall, Ersatz und Vergangenheit", Abschluss),
-            ("Aktivstatus im Entwurf, nach Abschluss und bei Ersatz", Aktivstatus),
+            ("Aktivstatus der Person im Entwurf, nach Abschluss und bei Ersatz", Aktivstatus),
+            ("Schichtart im Entwurf, nach Abschluss, bei Ersatz und in Altplänen", Schichtartstatus),
             ("Bedarfskopie und Eingabevalidierung", Eingaben),
             ("Dateitausch, Neustart, zweite Sitzung und CSV", Speicherung),
             ("30 Personen, sieben Tage und zwei historische Wochen", Laufzeit)
@@ -200,6 +201,54 @@ internal static class Program
         Muss(alterEintrag.AktivBeiFreigabe is null && !HatStatuskonflikt(aktiv.Id), "Unbekannter Altstatus.");
         d.Person(aktiv.Id).Eintritt = schicht.Tag.AddDays(1);
         Muss(HatStatuskonflikt(aktiv.Id), "Eintrittsdatum muss auch bei älteren Plänen geprüft werden.");
+    });
+    private static void Schichtartstatus() => MitTestordner(pfad =>
+    {
+        var (d,w) = Basis();
+        Erzeugen(d,w,Montag,true);
+        var s = w.Schichten.First(x => x.Besetzung.Count >= 2);
+        var art = d.Art(s.Art);
+        bool Konflikt() => Regelpruefer.Bericht(d,w).Any(k => k.Schicht == s && k.Regel == "GR-17");
+
+        art.Aktiv = false;
+        Muss(Konflikt(), "Im Entwurf muss eine deaktivierte Schichtart auffallen.");
+        Abgelehnt(() => Abschliessen(d,w,Montag,false));
+        art.Aktiv = true;
+        Muss(!Konflikt(), "Nach abgebrochenem Abschluss zählt der aktuelle Status.");
+        Abschliessen(d,w,Montag,true);
+        art.Aktiv = false;
+        Muss(!Konflikt(), "Spätere Deaktivierung der Schichtart wirkt rückwirkend.");
+
+        Entfernen(w,s,s.Besetzung[0].Person,Montag,true);
+        Muss(Regelpruefer.Kandidaten(d,w,s,false).Count == 0 &&
+            Regelpruefer.Kandidaten(d,w,s,true).Count == 0, "Deaktivierte Art bietet Ersatz an.");
+        art.Aktiv = true;
+        var ersatz = Regelpruefer.Kandidaten(d,w,s,false).First().Person.Id;
+        art.Aktiv = false;
+        Abgelehnt(() => Zuweisen(d,w,s,ersatz,Montag,true));
+        art.Aktiv = true;
+        Zuweisen(d,w,s,ersatz,Montag,false);
+        art.Aktiv = false;
+        using (var speichern = new Dateispeicher(pfad)) speichern.Speichern(d);
+        using var geladen = new Dateispeicher(pfad);
+        d = geladen.Stand;
+        w = d.Woche(Montag);
+        var tag = s.Tag;
+        s = w.Schichten.Single(x => x.Art == art.Id && x.Tag == tag);
+        Muss(s.Besetzung.Any(z => z.Person == ersatz) &&
+            s.Besetzung.All(z => z.ArtAktivBeiFreigabe == true) && !Konflikt(), "Ersatz nach Neustart.");
+
+        // Ältere Dateien kennen den Status der Schichtart bei Freigabe noch nicht.
+        s.Besetzung[0] = new Zuweisung(s.Besetzung[0].Person,false);
+        Muss(!Konflikt(), "Unbekannter Altstatus darf keinen rückwirkenden Verstoß erzeugen.");
+
+        (d,w) = Basis();
+        Erzeugen(d,w,Montag,true);
+        s = w.Schichten.First(x => x.Besetzung.Count > 0);
+        d.Art(s.Art).Aktiv = false;
+        Abschliessen(d,w,Montag,true);
+        d.Art(s.Art).Aktiv = true;
+        Muss(Konflikt(), "Eine bei Abschluss inaktive Schichtart muss erkennbar bleiben.");
     });
     private static void Eingaben()
     {
